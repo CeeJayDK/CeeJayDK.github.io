@@ -5,86 +5,95 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Shaders, shader tools, display tools and ASCII art by Christian “CeeJay” Jensen.">
 <title>CeeJay.dk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
 <script src="nav.js" defer></script>
 </head>
-<body data-fill="tint">
+<body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header>
 	<div class="wrap">
-		<a class="logo" href="/">CeeJay<span>.dk</span></a>
+		<a class="logo" href="/"><span class="dot"></span>CeeJay.dk</a>
 		<nav class="bar" aria-label="Main">
 			<ul>
-				<li class="has-menu">
-					<button class="bar-item" aria-expanded="false" aria-controls="menu-reshade">ReShade <span class="caret" aria-hidden="true"></span></button>
-					<ul class="menu" id="menu-reshade">
-						<li><a class="box" href="/SweetFX/"><b>SweetFX</b><small>My shader suite</small></a></li>
-						<li><a class="box" href="/reshade/"><b>ReShade</b><small>My part in it, and how SweetFX fits in</small></a></li>
-						<li><a class="box" href="https://github.com/CeeJayDK/ReShade-Testing-Initiative"><b>ReShade Testing Initiative</b><small>Editor tools for ReShade FX</small></a></li>
-					</ul>
+				<li class="has-menu reshade">
+					<button class="bar-item" aria-expanded="false" aria-controls="menu-reshade">reshade <span class="caret" aria-hidden="true"></span></button>
+					<div class="menu" id="menu-reshade">
+						<ul class="tiles">
+							<li><a class="tile" href="/SweetFX/"><b>SweetFX</b><small>My shader suite</small></a></li>
+							<li><a class="tile" href="/reshade/"><b>ReShade</b><small>My part in it, and how SweetFX fits in</small></a></li>
+							<li><a class="tile" href="https://github.com/CeeJayDK/ReShade-Testing-Initiative"><b>ReShade Testing Initiative</b><small>Editor tools for ReShade FX</small></a></li>
+						</ul>
+					</div>
 				</li>
-				<li class="has-menu">
-					<button class="bar-item" aria-expanded="false" aria-controls="menu-tools">Shader tools <span class="caret" aria-hidden="true"></span></button>
-					<ul class="menu" id="menu-tools">
-						<li><a class="box" href="/ShaderBridge/"><b>ShaderBridge</b><small>Port shaders between formats</small></a></li>
-						<li><a class="box" href="/sopt/"><b>SweetOpt</b><small>Verified shader optimization</small></a></li>
-						<li><a class="box" href="/sopt/gpu-blueprint/"><b>GPU Blueprint</b><small>Measure shader costs</small></a></li>
-					</ul>
+				<li class="has-menu tools">
+					<button class="bar-item" aria-expanded="false" aria-controls="menu-tools">shader tools <span class="caret" aria-hidden="true"></span></button>
+					<div class="menu" id="menu-tools">
+						<ul class="tiles">
+							<li><a class="tile" href="/ShaderBridge/"><b>ShaderBridge</b><small>Port shaders between formats</small></a></li>
+							<li><a class="tile" href="/sopt/"><b>SweetOpt</b><small>Verified shader optimization</small></a></li>
+							<li><a class="tile" href="/sopt/gpu-blueprint/"><b>GPU Blueprint</b><small>Measure shader costs</small></a></li>
+						</ul>
+					</div>
 				</li>
-				<li class="has-menu">
-					<button class="bar-item" aria-expanded="false" aria-controls="menu-display">Display <span class="caret" aria-hidden="true"></span></button>
-					<ul class="menu" id="menu-display">
-						<li><a class="box" href="/MonitorMage/"><b>MonitorMage</b><small>Windows display controls</small></a></li>
-						<li><a class="box" href="/CalibrateColor/"><b>CalibrateColor</b><small>Set up your monitor or TV</small></a></li>
-					</ul>
+				<li class="has-menu display">
+					<button class="bar-item" aria-expanded="false" aria-controls="menu-display">display <span class="caret" aria-hidden="true"></span></button>
+					<div class="menu" id="menu-display">
+						<ul class="tiles">
+							<li><a class="tile" href="/MonitorMage/"><b>MonitorMage</b><small>Windows display controls</small></a></li>
+							<li><a class="tile" href="/CalibrateColor/"><b>CalibrateColor</b><small>Set up your monitor or TV</small></a></li>
+						</ul>
+					</div>
 				</li>
-				<li><a class="bar-item" href="/Ascii-art/">ASCII art</a></li>
-				<li><a class="bar-item" href="https://github.com/CeeJayDK">GitHub</a></li>
+				<li class="ascii"><a class="bar-item" href="/Ascii-art/">ascii art</a></li>
+				<li><a class="bar-item" href="https://github.com/CeeJayDK">github</a></li>
 			</ul>
 		</nav>
 	</div>
 </header>
 
 <main id="main" class="wrap">
-	<div class="intro">
+	<section class="hero">
 		<h1>Hi, I’m CeeJay.</h1>
-		<p>I write post-processing shaders. I made SweetFX and co-made ReShade with crosire. This is where my projects live.</p>
-	</div>
+		<p class="lead">I write post-processing shaders. I made SweetFX and co-made ReShade with crosire. This is where my projects live.</p>
+	</section>
 
 	<div class="groups">
-	<section>
-		<h2>ReShade</h2>
-		<div class="boxes">
-			<a class="box" href="/SweetFX/"><b>SweetFX</b><small>Post-processing shader suite: SMAA, color grading, sharpening and more.</small></a>
-			<a class="box" href="/reshade/"><b>ReShade</b><small>My part in ReShade, and how SweetFX fits in.</small></a>
-			<a class="box" href="https://github.com/CeeJayDK/ReShade-Testing-Initiative"><b>ReShade Testing Initiative</b><small>Editor tooling for writing and debugging ReShade FX code.</small></a>
-		</div>
-	</section>
+		<section class="reshade">
+			<h2>ReShade</h2>
+			<div class="tiles">
+				<a class="tile" href="/SweetFX/"><b>SweetFX</b><small>Post-processing shader suite: SMAA, color grading, sharpening and more.</small></a>
+				<a class="tile" href="/reshade/"><b>ReShade</b><small>My part in ReShade, and how SweetFX fits in.</small></a>
+				<a class="tile" href="https://github.com/CeeJayDK/ReShade-Testing-Initiative"><b>ReShade Testing Initiative</b><small>Editor tooling for writing and debugging ReShade FX code.</small></a>
+			</div>
+		</section>
 
-	<section>
-		<h2>Shader tools</h2>
-		<div class="boxes">
-			<a class="box" href="/ShaderBridge/"><b>ShaderBridge</b><small>Moves shader effects between engines and formats, like Shadertoy to ReShade FX.</small></a>
-			<a class="box" href="/sopt/"><b>SweetOpt</b><small>Finds faster, verified ways to write the math in ReShade FX and HLSL shaders.</small></a>
-			<a class="box" href="/sopt/gpu-blueprint/"><b>GPU Blueprint</b><small>Measures what each shader operation and texture read costs on your GPU.</small></a>
-		</div>
-	</section>
+		<section class="tools">
+			<h2>Shader tools</h2>
+			<div class="tiles">
+				<a class="tile" href="/ShaderBridge/"><b>ShaderBridge</b><small>Moves shader effects between engines and formats, like Shadertoy to ReShade FX.</small></a>
+				<a class="tile" href="/sopt/"><b>SweetOpt</b><small>Finds faster, verified ways to write the math in ReShade FX and HLSL shaders.</small></a>
+				<a class="tile" href="/sopt/gpu-blueprint/"><b>GPU Blueprint</b><small>Measures what each shader operation and texture read costs on your GPU.</small></a>
+			</div>
+		</section>
 
-	<section>
-		<h2>Display</h2>
-		<div class="boxes">
-			<a class="box" href="/MonitorMage/"><b>MonitorMage</b><small>Curves, color controls, night light and per-app profiles for Windows.</small></a>
-			<a class="box" href="/CalibrateColor/"><b>CalibrateColor</b><small>Test patterns and a walkthrough for setting up an SDR monitor or TV.</small></a>
-		</div>
-	</section>
+		<section class="display">
+			<h2>Display</h2>
+			<div class="tiles">
+				<a class="tile" href="/MonitorMage/"><b>MonitorMage</b><small>Curves, color controls, night light and per-app profiles for Windows.</small></a>
+				<a class="tile" href="/CalibrateColor/"><b>CalibrateColor</b><small>Test patterns and a walkthrough for setting up an SDR monitor or TV.</small></a>
+			</div>
+		</section>
 
-	<section>
-		<h2>ASCII art</h2>
-		<div class="boxes">
-			<a class="box" href="/Ascii-art/"><b>Art with a bit of character</b><small>Pictures and stories made of text, from my old website.</small></a>
-		</div>
-	</section>
+		<section class="ascii">
+			<h2>ASCII art</h2>
+			<div class="tiles">
+				<a class="tile" href="/Ascii-art/"><b>Art with a bit of character</b><small>Pictures and stories made of text, from my old website.</small></a>
+			</div>
+		</section>
 	</div>
 </main>
 
